@@ -1,0 +1,6 @@
+.DS_Store
+
+# 本机工具的本地状态，不发布
+.mimosa/
+.v2c/
+.video_agent/
