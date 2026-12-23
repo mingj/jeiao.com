@@ -11,7 +11,7 @@
 - 首页的名字、介绍、联系图标：改 `hugo.yaml` 里的 `params.homeInfoParams` 和 `params.socialIcons`。
 - “关于”页：改 `content/about.md`。
 - 加文章：在 `content/posts/` 新建一个英文文件名的 `.md`，开头照抄 `content/posts/hello-world.md` 顶部 `---` 之间的几行；`date` 要写成带时区的格式（例如 `2026-12-23T10:00:00+08:00`）；`draft: true` 的文章不会发布；文件名就是网址。
-- 文章页右上角有“编辑”链接，点了直接进 GitHub 编辑页。
+- 文章标题下方有“编辑”链接，点了直接进 GitHub 编辑页。
 - 怎么确认发布成功：仓库的 Actions 页面出现绿勾。
 
 ## 目录结构
@@ -20,7 +20,7 @@
 |---|---|
 | `hugo.yaml` | 站点配置：首页文案、菜单、主题参数 |
 | `content/` | 页面和文章（`about.md`、`posts/`、`search.md`、`archives.md`） |
-| `static/` | 原样发布的静态文件（`CNAME`、`.nojekyll`、`favicon.svg`） |
+| `static/` | 原样发布的静态文件（`CNAME`、`.nojekyll`、图标文件） |
 | `i18n/` | 界面文案中文翻译 |
 | `themes/PaperMod/` | PaperMod 主题整包（不要手改） |
 | `.github/workflows/gh-pages.yml` | 自动构建发布的工作流 |
