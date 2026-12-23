@@ -65,6 +65,7 @@ params:
   homeInfoParams:
     Title: "jeiao"
     Content: "这里是 jeiao 的个人主页，用来放我的介绍和文章。"
+    Image: "/avatar.jpg"
 
   socialIcons:
     - name: github
