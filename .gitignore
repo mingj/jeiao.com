@@ -4,3 +4,8 @@
 .mimosa/
 .v2c/
 .video_agent/
+
+# Hugo 构建产物，不提交
+public/
+resources/_gen/
+.hugo_build.lock

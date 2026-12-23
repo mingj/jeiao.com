@@ -1,0 +1,106 @@
+baseURL: "https://jeiao.com/"
+title: jeiao
+locale: zh
+defaultContentLanguage: zh
+hasCJKLanguage: true
+timeZone: Asia/Shanghai
+
+theme: ["PaperMod"]
+
+enableRobotsTXT: true
+enableEmoji: true
+enableInlineShortcodes: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+pygmentsUseClasses: true
+mainsections: ["posts"]
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+pagination:
+  disableAliases: false
+  pagerSize: 10
+
+taxonomies:
+  category: categories
+  tag: tags
+  series: series
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+params:
+  env: production
+  title: jeiao
+  description: "jeiao 的个人主页"
+  author: jeiao
+  DateFormat: "2006-01-02"
+  defaultTheme: auto
+  disableThemeToggle: false
+
+  ShowReadingTime: false
+  ShowWordCount: false
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowRssButtonInSectionTermList: false
+  UseHugoToc: true
+  disableSpecial1stPost: false
+  disableScrollToTop: false
+  comments: false
+
+  assets:
+    disableHLJS: true
+    favicon: /favicon.svg
+
+  label:
+    text: "jeiao"
+
+  homeInfoParams:
+    Title: "jeiao"
+    Content: "这里是 jeiao 的个人主页，用来放我的介绍和文章。"
+
+  socialIcons:
+    - name: github
+      title: GitHub
+      url: "https://github.com/mingj"
+
+  editPost:
+    URL: "https://github.com/mingj/jeiao.com/edit/main/content"
+    Text: "编辑"
+    appendFilePath: true
+
+  cover:
+    hidden: true
+    hiddenInList: true
+    hiddenInSingle: true
+
+menu:
+  main:
+    - identifier: about
+      name: 关于
+      url: /about/
+      weight: 1
+    - identifier: archives
+      name: 归档
+      url: /archives/
+      weight: 2
+    - identifier: search
+      name: 搜索
+      url: /search/
+      weight: 3
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
